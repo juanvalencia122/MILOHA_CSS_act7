@@ -1,0 +1,7 @@
+article {
+    transition: 0.3s;
+
+    &:hover {
+        box-shadow: 0 4px 12px rgba(48, 32, 25, 0.15);
+    }
+}
